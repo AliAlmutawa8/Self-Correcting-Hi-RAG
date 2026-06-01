@@ -1,0 +1,6 @@
+ollama
+pypdf
+PyPDF2
+numpy>=1.24
+faiss-cpu
+pytest>=7.0
